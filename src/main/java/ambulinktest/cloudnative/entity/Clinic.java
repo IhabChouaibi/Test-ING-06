@@ -21,7 +21,7 @@ public class Clinic {
     private  Long id  ;
     private String code ;
     private String name ;
-    private String addres ;
+    private String address ;
     private  String email;
     private String city ;
     private  String  phoneNumber ;
